@@ -35,7 +35,7 @@ def show_number_window(number, display_ms):
     root.mainloop()
 
 def get_user_settings():
-    print("⚙️ НАСТРОЙКИ ИГРЫ")
+    print("НАСТРОЙКИ ИГРЫ")
     try:
         levels = int(input("Сколько уровней вы хотите пройти(например 6)?: "))
         seconds = float(input("Сколько секунд показывать число(например 3)?: "))
@@ -47,7 +47,7 @@ def game():
     max_levels, display_time_ms = get_user_settings()
     current_level, digits_count = 1, 3 
     
-    print(f"\n🚀 ИГРА НАЧИНАЕТСЯ!")
+    print(f"\nИГРА НАЧИНАЕТСЯ!")
 
     while current_level <= max_levels:
         print(f"\n--- УРОВЕНЬ {current_level} ---")
@@ -62,15 +62,15 @@ def game():
         answer = input("Введите число: ").strip()
 
         if answer == number:
-            print("✅ ВЕРНО!")
+            print("ВЕРНО!")
             current_level += 1
             digits_count += 1
             display_time_ms += 200 
         else:
-            print(f"❌ ОШИБКА! Правильный ответ: {number}")
+            print(f"ОШИБКА! Правильный ответ: {number}")
             time.sleep(1)
 
-    print(f"\n🏆 ПОБЕДА! Пройдено уровней: {max_levels}")
+    print(f"\nПОБЕДА! Пройдено уровней: {max_levels}")
 
 if __name__ == "__main__":
     game()
