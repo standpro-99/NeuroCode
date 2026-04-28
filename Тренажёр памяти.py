@@ -4,7 +4,7 @@ import time
 
 def show_number_window(number, display_ms):
     root = tk.Tk()
-    root.title("NeuroCode: проверяй и запоминай")
+    root.title("NeuroCode")
     
     # Размер и позиция
     w, h = 400, 300
